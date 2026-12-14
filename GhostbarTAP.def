@@ -1,0 +1,4 @@
+LIBRARY GhostbarTAP
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow PRIVATE

@@ -1,0 +1,8 @@
+# Build output (rebuild with build.cmd)
+obj/
+*.exe
+*.dll
+*.old
+# Debug switch and log for the helper
+*.debug
+*.log
