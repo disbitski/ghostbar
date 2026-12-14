@@ -123,3 +123,14 @@ The wallpaper in the screenshots is artwork from **EverQuest Legends: Rulers of
 Kunark**, shown here just to show off Ghostbar. It belongs to its owners. Find
 out more about the game at
 [everquestlegends.com](https://www.everquestlegends.com/home).
+
+## License
+
+Ghostbar's original project code is available under the [MIT License](LICENSE).
+Copyright (c) 2026 Dave Isbitski.
+
+Third-party components retain their own licenses and notices. The MIT license
+does not cover third-party artwork, game content, logos, or trademarks shown in
+the screenshots, including the EverQuest Legends: Rulers of Kunark wallpaper.
+Those remain with their respective owners; this repository does not grant
+permission to reuse them. See [Credits](#credits) for the artwork attribution.
