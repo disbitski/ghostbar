@@ -33,7 +33,9 @@ levels add a tint in your theme's taskbar color:
 
 ## Requirements
 
-- Windows 11 with the XAML taskbar (built and tested on 26H2, build 26300).
+- x64 Windows 11 with the XAML taskbar (built and tested on 26H2, build
+  26300). The current build targets Intel/AMD x64; no native ARM64 build is
+  provided.
 - To build: the Visual Studio C++ Build Tools with the Windows SDK, for the
   helper DLL. The tray app uses the C# compiler that ships with Windows.
 
@@ -87,11 +89,12 @@ swaps the accent for a transparent one, tinted with your theme's taskbar color
 at the chosen opacity. At 100% it asks Explorer to redraw its normal look.
 
 Explorer re-applies its frosted look at times, for example when the taskbar
-comes back after a fullscreen video, or when Start opens. To stop that from
-ever showing, the helper intercepts Explorer's own "set accent" calls for the
-taskbar windows and swaps in the clear one before anything reaches the screen.
-Nothing on disk is patched: exiting the app, or restarting Explorer, gives you
-the stock taskbar back.
+comes back after a fullscreen video, or when Start opens. The helper is designed
+to prevent a visible flash by intercepting Explorer's own "set accent" calls for
+taskbar windows and substituting the chosen transparent accent. If that hook
+can't be installed, it falls back to applying the accent periodically, so a
+brief frosted flash can still occur. No system files are patched: exiting the
+app, or restarting Explorer, gives you the stock taskbar back.
 
 If Explorer restarts, the app notices within a couple of seconds and re-attaches.
 
@@ -104,10 +107,15 @@ If Explorer restarts, the app notices within a couple of seconds and re-attaches
   then restart Explorer. The helper writes `GhostbarTAP.log` there,
   listing the taskbar elements it finds.
 
-## Contributors
+## Human-AI Collaboration
 
-- Dave Isbitski ([@disbitski](https://github.com/disbitski)): idea, design, testing
-- Claude (Anthropic): code
+- **Dave Isbitski ([@disbitski](https://github.com/disbitski))**: intent,
+  requirements, design decisions, hands-on Windows testing, and final judgment
+  about what ships.
+- **Claude (Anthropic)**: AI-assisted implementation and documentation.
+
+For me, that is the 4D loop in practice: decide what to delegate, describe the
+experience, judge the result in real use, and stay responsible for what ships.
 
 ## Credits
 
