@@ -1,8 +1,35 @@
 # Ghostbar
 
-A tiny tray app that makes the Windows 11 taskbar background see-through, so
-your wallpaper shows behind the taskbar icons. It's the same look the NVIDIA
-driver glitch produced, on purpose and adjustable.
+A tiny tray app that makes the Windows 11 taskbar see-through, so your
+wallpaper shows all the way to the bottom of the screen. Your icons float right
+on top of it.
+
+![A Windows 11 desktop with an EverQuest Legends: Rulers of Kunark wallpaper. The taskbar is fully clear, so the artwork runs to the bottom edge with the taskbar icons on top.](docs/screenshots/desktop.jpg)
+
+<sub>Ghostbar at 0% over an EverQuest Legends: Rulers of Kunark wallpaper. See [Credits](#credits).</sub>
+
+## The story
+
+I game on a big 4K TV from my recliner, with a lapboard for the keyboard and
+mouse. I love having gaming art as my desktop background, and on a screen that
+size the taskbar strip along the bottom always cut into it.
+
+Then I updated my NVIDIA driver, and a bug left the taskbar completely
+transparent for a while. The background art ran all the way to the bottom
+edge with just the icons floating on it, and I loved it. Then it was gone.
+So we built Ghostbar to bring that look back on purpose, and to keep it.
+
+## What it looks like
+
+Right-click the ghost in the tray for the menu. Choose a preset opacity, or
+**Custom...** for a slider:
+
+<img src="docs/screenshots/menu.png" alt="Ghostbar's tray menu: Enabled, Taskbar opacity with presets from 0% fully clear to 100% Windows colors plus Custom, Start with Windows, a status line reading Active: taskbar at 0% opacity, and Exit. The ghost icon sits in the tray below." width="480">
+
+The same taskbar at three opacity levels. 0% is fully clear, and higher
+levels add a tint in your theme's taskbar color:
+
+![The same taskbar at 0%, 50% and 75% opacity, stacked. At 0% the wallpaper shows through untouched; at 50% and 75% a progressively darker tint covers it.](docs/screenshots/opacity-levels.png)
 
 ## Requirements
 
@@ -81,3 +108,10 @@ If Explorer restarts, the app notices within a couple of seconds and re-attaches
 
 - Dave Isbitski ([@disbitski](https://github.com/disbitski)): idea, design, testing
 - Claude (Anthropic): code
+
+## Credits
+
+The wallpaper in the screenshots is artwork from **EverQuest Legends: Rulers of
+Kunark**, shown here just to show off Ghostbar. It belongs to its owners. Find
+out more about the game at
+[everquestlegends.com](https://www.everquestlegends.com/home).
