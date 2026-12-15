@@ -33,6 +33,11 @@ if not exist "%CSC%" (
   echo Could not find the 64-bit csc.exe from .NET Framework 4.x.
   exit /b 1
 )
+rem Same for the tray app: a running Ghostbar.exe can't be overwritten, but it
+rem can be renamed, so the build works while Ghostbar is running.
+del Ghostbar.*.old 2>nul
+if exist Ghostbar.exe del Ghostbar.exe 2>nul
+if exist Ghostbar.exe ren Ghostbar.exe Ghostbar.%RANDOM%.old
 "%CSC%" /nologo /optimize+ /target:winexe /platform:x64 ^
   /r:System.Windows.Forms.dll /r:System.Drawing.dll ^
   /out:Ghostbar.exe Ghostbar.cs
